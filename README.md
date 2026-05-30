@@ -60,6 +60,11 @@
 
 ### 📦 Datasets
 
+Datasets can be downloaded from:
+
+- ☁️ [Google Drive](https://drive.google.com/drive/folders/1tX31KjsDmdx2DdvhjQNEACLPii_IEr1e)
+- 💿 [Baidu Netdisk](https://pan.baidu.com/s/1i94zp487QqLbflHnjd71Fg?pwd=5ear)
+
 | Dataset | #Pairs | Description |
 |---------|--------|-------------|
 | 🧑 **Human** | ~6.7K | Curated human drug-target interactions |
@@ -149,7 +154,6 @@ bash train.sh
 ├── modules.py               # Building blocks (ModalityInteractionLearner, Classifier, MultiModalAttentionalPooler)
 ├── attention.py             # BidirectionalCrossAttention, AttentionalPooler
 ├── dataloader.py            # DTIDataset & DataLoader (loads pre-computed embeddings)
-├── configs.py               # Legacy YACS configuration (kept for reference; superseded by argparse in main.py)
 ├── train_util.py            # Training & evaluation loops (AdamW, ReduceLROnPlateau, early stopping)
 ├── utils.py                 # Reproducibility seed, collate function, checkpoint I/O, logger
 ├── requirements.txt         # Full Python dependencies
