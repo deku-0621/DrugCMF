@@ -38,8 +38,6 @@ class DTIDataset(torch.utils.data.Dataset):
 
 def get_dataloader(data, split, batch_size, num_workers):
     """
-    Train the DrugSR model for DTI (Drug-Target Interaction) prediction.
-
     Parameters:
     ----------
     data : str

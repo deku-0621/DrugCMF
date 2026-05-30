@@ -1,5 +1,6 @@
 .vscode/
 loggers*/
 checkpoints*/
-dataset*/
 __pycache__/
+datasets/*
+!datasets/README.md

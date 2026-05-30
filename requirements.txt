@@ -65,7 +65,6 @@ ipykernel==6.29.5
 ipython==8.30.0
 ipywidgets==8.1.5
 isoduration==20.11.0
-jacobian @ git+https://github.com/facebookresearch/jacobian_regularizer@32bb044c4c0163c908ef3c166d07d4ab2a248e07
 jedi==0.19.2
 Jinja2==3.1.3
 joblib==1.4.2
@@ -179,7 +178,6 @@ seaborn==0.13.2
 selfies==2.1.2
 Send2Trash==1.8.3
 sentencepiece==0.2.0
-sentry-sdk==2.19.2
 setproctitle==1.3.4
 setuptools==75.1.0
 six==1.16.0
@@ -217,7 +215,6 @@ unfoldNd==0.2.3
 unicore
 uri-template==1.3.0
 urllib3==2.2.3
-wandb==0.19.1
 wcwidth==0.2.13
 webcolors==24.11.1
 webencodings==0.5.1

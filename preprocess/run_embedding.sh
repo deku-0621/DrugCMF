@@ -1,10 +1,4 @@
 #!/bin/bash
-#SBATCH -p bme_a10080g
-#SBATCH -N 1
-#SBATCH -n 10
-#SBATCH -t 5-00:00:00
-#SBATCH --gres=gpu:1
-#SBATCH --mem=50G
 
 python preprocess/get_embedding.py \
     --dataset bindingdb \
